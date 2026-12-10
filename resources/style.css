@@ -96,14 +96,6 @@ h2 {
  background-color: #00843D;
 }
 
-.game-controls{
-  padding: 11px 20px;
-  color: #FFFFFF;
-  display: flex;
-  margin: 
-  gap 15px;
-}
-
 footer {
   text-align: center;
 }
@@ -119,7 +111,7 @@ footer {
  padding: 10px;
  margin: 0;
  font-family: 'VT323', Monospace;
- font-size: 80px;
+ font-size: 45px;
  border-bottom: 5px solid black;
  width: auto;
  height: auto;
@@ -128,32 +120,15 @@ footer {
 #thome {
  background-color: springgreen;
  border-radius: 8px;
- padding: 12px 20px;
  cursor: pointer;
  color: #A78BFA;
 }
 
-table {
- border: 3px solid black;
- text-align: center;
-}
-
-#ttttable {
- border-collapse: collapse;
- border-style: hidden;
- text-align: justify;
-}
-
-.tdiv{
-  float: center;
-}
-
-th {
-  padding: 5px;
-}
-
-.game-controls:hover{
-  background-color: orange;
+#game-controls {
+ background-color: springgreen;
+ border-radius: 8px;
+ cursor: pointer;
+ color: #A78BFA;
 }
 
 .gameBoard {
@@ -176,10 +151,29 @@ th {
   color: #C4B5FD;
 }
 
+
 /*SNAKE*/
 #sbody {
  text-align: center;
  display: block;
+}
+
+#Sheader {
+  text-align: center;
+  padding: 10px;
+  margin: 0;
+  font-family: 'VT323', Monospace;
+  font-size: 45px;
+  border-bottom: 5px solid black;
+  width: auto;
+  height: auto;
+}
+
+#shome {
+ background-color: #A78BFA;
+ border-radius: 8px;
+ cursor: pointer;
+ color: springgreen;
 }
 
 .sgameBoard {
@@ -203,29 +197,22 @@ th {
 }
 
 .Snake {
-  font-size: 90px;
+  font-size: 20px;
   text-decoration: underline;
   flex-shrink: 1;
 }
 
-#stable {
- border-collapse: collapse;
- border-style: hidden;
-  margin-left: 20px;
- text-align: justify;
+.scell.snake {
+  background-color: #22C55E;
+  border-radius: 8px;
 }
 
-th {
- border: 1px solid black;
- font-size: 30px; 
- color: #A78BFA;
+.scell.snake-head {
+  background-color: #15803D;
+  border-radius: 10px;
 }
 
-td {
-  border: 1px solid black;
-  font-size: 30px; 
-  color: #A78BFA;
+.scell.food {
+  background-color: #EF4444;
+  border-radius: 15px;
 }
-
-
-

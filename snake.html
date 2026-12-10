@@ -2,16 +2,21 @@
 <html>
  <head>
    <meta name="viewport" content="width=device-width,initial-scale=1" >
-   <link href="style.css" rel="stylesheet">
-   <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=VT323&display=swap" rel="stylesheet">
-   <script rel = "stylesheet" href ="https://kit.fontawesome.com/8854938342.js" crossorigin="anonymous"></script>
-   <script src="script.js"></script>
+   <link href="./resources/style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=VT323&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/8854938342.js" crossorigin="anonymous"></script>
+   <script src="./resources/scripts/Sscript.js" defer></script>
    <title>GameSite-Snake</title>
  </head>
  <body id="sbody">
-   <h1 class="Snake">Snake</h1>
-   <a href="index.html"><button id="shome" class= "fa-solid fa-house"><strong>Home</strong></button></a>
-    <main>
+  <header id="Sheader">
+   <h1>Snake</h1>
+   <a id="shome" href="'index.html">Home<i class="fa-solid fa-house"></i></a>
+   </header> 
+   <main>
+      <p id="gameMessage">Click Start to play</p>
+      <p id="SgameScores">Highest Score: 0 | Score: 0</p>
+
       <div class="sgameBoard">
        <div class="scell"></div>
        <div class="scell"></div>
@@ -122,28 +127,14 @@
        <div class="scell"></div>
        <div class="scell"></div>
        <div class="scell"></div>
-     
-    <table id="stable">
-      <thead>
-        <tr>
-          <th scope="row">Date Played</th>
-          <th scope="row">Score</th>
-        </tr>
-        <tr>
-          <td>*MM/DD/YYYY*</td>
-          <td>*Score*</td>
-        </tr>
-         <tr>
-          <td>*MM/DD/YYYY*</td>
-          <td>*Score*</td>
-        </tr>
-         <tr>
-          <td>*MM/DD/YYYY*</td>
-          <td>*Score*</td>
-        </tr>
-      </thead>
-    </table>
-  </div>
- </main>
+       </div>
+       
+
+    <div class="sgame-controls"> 
+    <button id="SstartGame" type="button"><i class="fa-solid fa-play"></i> Start</button>
+    <button id="SrestartGame" type="button"><i class="fa-solid fa-rotate-right"></i>Restart</button>
+    </div>
+
+   </main>
   </body>
 </html>

@@ -1,0 +1,29 @@
+const snakeCells = document.querySelectorAll('.scell');
+
+let snake = [44, 45, 46];
+
+//draw snake
+function drawSnake(){
+  snakeCells.forEach(cell => {
+    cell.classList.remove("snake", "snake-head");
+  });
+  snake.forEach(position => {
+    snakeCells[position].classList.add("snake");
+  });
+  snakeCells[snake[0]].classList.add("snake-head");
+} 
+drawSnake();
+
+//create snake food
+function createFood(){
+  let randomPosition;
+
+  do {
+    randomPosition = Math.floor(Math.random() * snakeCells.length);
+  } while (snake.includes(randomPosition));
+  
+  food = randomPosition;
+  snakeCells[food].classList.add('food');
+}
+createFood();
+
