@@ -133,28 +133,6 @@ footer {
  color: #A78BFA;
 }
 
-table {
- border: 3px solid black;
- text-align: center;
-}
-
-#ttttable {
- border-collapse: collapse;
- border-style: hidden;
- text-align: justify;
-}
-
-.tdiv{
-  float: center;
-}
-
-th {
-  padding: 5px;
-}
-
-.game-controls:hover{
-  background-color: orange;
-}
 
 .gameBoard {
  display: grid;
@@ -207,25 +185,3 @@ th {
   text-decoration: underline;
   flex-shrink: 1;
 }
-
-#stable {
- border-collapse: collapse;
- border-style: hidden;
-  margin-left: 20px;
- text-align: justify;
-}
-
-th {
- border: 1px solid black;
- font-size: 30px; 
- color: #A78BFA;
-}
-
-td {
-  border: 1px solid black;
-  font-size: 30px; 
-  color: #A78BFA;
-}
-
-
-
