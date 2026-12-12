@@ -170,10 +170,10 @@ footer {
 }
 
 #shome {
- background-color: #A78BFA;
+ background-color: springgreen;
  border-radius: 8px;
  cursor: pointer;
- color: springgreen;
+ color: #A78BFA ;
 }
 
 .sgameBoard {

@@ -1,4 +1,8 @@
-const snakeCells = document.querySelectorAll('.scell');
+const snakeCells = document.querySelectorAll(".scell");
+const startButton = document.getElementById("SstartGame");
+const restartButton = document.getElementById("SrestartGame");
+const highestScoreDisplay = document.getElementById("highestScore");
+const currentScoreDisplay = document.getElementById("currentScore");
 
 let snake = [44, 45, 46];
 
