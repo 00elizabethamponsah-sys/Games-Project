@@ -4,7 +4,7 @@ const restartButton = document.getElementById("SrestartGame");
 const highestScoreDisplay = document.getElementById("highestScore");
 const currentScoreDisplay = document.getElementById("currentScore");
 
-let snake = [44, 45, 46];
+let snake = [52, 53, 54];
 
 //draw snake
 function drawSnake(){

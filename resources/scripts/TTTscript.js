@@ -35,12 +35,6 @@ function startGame() {
         cell.classList.remove("X", "O", "Winner");
     });
 }
-startGame();
-
-function clickedCell() {
-
-}
-clickedCell();
 
 function checkWinner () {
     for (const line of winningCombinations) {
@@ -59,7 +53,6 @@ function checkWinner () {
  
     return false;
 }
-checkWinner();
 
 function checkTie() {
     for (const position of board) {
@@ -69,11 +62,15 @@ function checkTie() {
     }
     return true;
 }
-checkWinner();
 
 function updateScores() {
     scoreDisplay.innerHTML = "X: " + scores.X +
     " | O: " + scores.O +
     " | Ties: " + scores.Ties +;
 }
-updateScores();
+
+function finishGame(score) {
+    gameActive = false;
+
+    if ()
+}
