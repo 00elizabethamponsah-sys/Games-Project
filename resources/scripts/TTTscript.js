@@ -66,11 +66,9 @@ function checkTie() {
 function updateScores() {
     scoreDisplay.innerHTML = "X: " + scores.X +
     " | O: " + scores.O +
-    " | Ties: " + scores.Ties +;
+    " | Ties: " + scores.Ties +
 }
 
 function finishGame(score) {
     gameActive = false;
-
-    if ()
 }
