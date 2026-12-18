@@ -1,3 +1,6 @@
+:root {
+  font-family: 'VT323', Monospace;
+ }
 body {
   background-color: #101827;
   font-family: 'VT323', Monospace;
@@ -96,14 +99,6 @@ h2 {
  background-color: #00843D;
 }
 
-.game-controls{
-  padding: 11px 20px;
-  color: #FFFFFF;
-  display: flex;
-  margin: 
-  gap 15px;
-}
-
 footer {
   text-align: center;
 }
@@ -119,8 +114,8 @@ footer {
  padding: 10px;
  margin: 0;
  font-family: 'VT323', Monospace;
+ border-bottom: #121827;
  font-size: 80px;
- border-bottom: 5px solid black;
  width: auto;
  height: auto;
 }
@@ -184,4 +179,27 @@ footer {
   font-size: 90px;
   text-decoration: underline;
   flex-shrink: 1;
+}
+
+#shome {
+ background-color: springgreen;
+ border-radius: 8px;
+ padding: 12px 20px;
+ cursor: pointer;
+ color: #A78BFA;
+}
+
+.scell.head {
+  border-radius: 28px;
+  background-color: #00843D;
+}
+
+.scell.body {
+  border-radius: 30px;
+  background-color: springgreen;
+}
+
+.scell.food {
+  border-radius: 30px;
+  background-color: tomato;
 }

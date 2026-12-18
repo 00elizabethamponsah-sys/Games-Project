@@ -4,13 +4,15 @@
    <meta name="viewport" content="width=device-width,initial-scale=1" >
    <link href="./resources/style.css" rel="stylesheet">
    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=VT323&display=swap" rel="stylesheet">
-   <script rel = "stylesheet" href ="https://kit.fontawesome.com/8854938342.js" crossorigin="anonymous"></script>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
    <script src="./resources/Sscript.js"></script>
    <title>GameSite-Snake</title>
  </head>
  <body id="sbody">
    <h1 class="Snake">Snake</h1>
-   <a href="index.html"><button id="shome" class= "fa-solid fa-house"><strong>Home</strong></button></a>
+   <a href="index.html"><button id="shome"><i class= "fa-solid fa-house"></i></button></a>
+   <p id="gameMessage">Click Start to play!</p>
+   <p id="gameScores"><span id="highestScore">Highest Score: 0 | </span><span id="score">Score: 0</span></p>
     <main>
       <div class="sgameBoard">
        <div class="scell"></div>
@@ -19,7 +21,7 @@
        <div class="scell"></div>
        <div class="scell"></div>
        <div class="scell"></div>
-       <div class="scell"></div>
+       <div class="scell"></div> 
        <div class="scell"></div>
        <div class="scell"></div>
        <div class="scell"></div>
@@ -125,8 +127,8 @@
        </div>
 
       <div class="sgame-controls"> 
-    <button class="fa-solid fa-play">Start</button>
-    <button class="fa-solid fa-rotate-right">Restart</button>
+    <button id="startGame" type="button"><i class="fa-solid fa-play"></i> Start</button>
+    <button id="restartGame" type="button"><i class="fa-solid fa-rotate-right"></i> Restart</button>
    </div>
  </main>
   </body>

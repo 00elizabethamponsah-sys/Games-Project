@@ -5,15 +5,17 @@
    <link href="./resources/style.css" rel="stylesheet">
    <script src="./resources/TTTscript.js"></script>
    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=VT323&display=swap" rel="stylesheet">
-   <script rel = "stylesheet" href ="https://kit.fontawesome.com/8854938342.js" crossorigin="anonymous"></script>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
    <title>TicTacToe-Game</title>
   </head>
   <body id="tbody">
   <header id="theader">
    <h1>TicTacToe</h1>
-   <a href="index.html"><button id="thome" class= "fa-solid fa-house"><strong>Home</strong></button></a>
+   <a href="index.html"><button id="thome"><i class= "fa-solid fa-house"></i></button></a>
   </header>
   <main id= 'tmain'>
+    <p id="gameMessage">Click Start to play!</p>
+    <p id="SgameScores">X: 0 |O: 0 |Ties: 0</p>
    <div class="gameBoard">
     <div class="cell"></div>
     <div class="cell"></div>
@@ -29,8 +31,8 @@
    </div>
 
    <div class="game-controls"> 
-    <button class="fa-solid fa-play">Start</button>
-    <button class="fa-solid fa-rotate-right">Restart</button>
+    <button><i class="fa-solid fa-play"></i> Start</button>
+    <button><i class="fa-solid fa-rotate-right"></i> Restart</button>
    </div>
    </main>
   </body>
