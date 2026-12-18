@@ -14,6 +14,20 @@
    <p id="gameMessage">Click Start to play!</p>
    <p id="gameScores"><span id="highestScore">Highest Score: 0 | </span><span id="score">Score: 0</span></p>
     <main>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=VT323&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/8854938342.js" crossorigin="anonymous"></script>
+   <script src="./resources/scripts/Sscript.js" defer></script>
+   <title>GameSite-Snake</title>
+ </head>
+ <body id="sbody">
+  <header id="Sheader">
+   <h1>Snake</h1>
+   <a id="shome" href="index.html">Home<i class="fa-solid fa-house"></i></a>
+   </header> 
+   <main>
+      <p id="gameMessage">Click Start to play</p>
+      <p id="SgameScores">Highest Score: <span id="highestScore">0</span> | Score: <span id="currentScore">0</span></p>
+
       <div class="sgameBoard">
        <div class="scell"></div>
        <div class="scell"></div>
@@ -125,11 +139,18 @@
        <div class="scell"></div>
        <div class="scell"></div>
        </div>
+       
 
       <div class="sgame-controls"> 
     <button id="startGame" type="button"><i class="fa-solid fa-play"></i> Start</button>
     <button id="restartGame" type="button"><i class="fa-solid fa-rotate-right"></i> Restart</button>
    </div>
  </main>
+    <div class="sgame-controls"> 
+    <button id="SstartGame" type="button"><i class="fa-solid fa-play"></i> Start</button>
+    <button id="SrestartGame" type="button"><i class="fa-solid fa-rotate-right"></i>Restart</button>
+    </div>
+
+   </main>
   </body>
 </html>
